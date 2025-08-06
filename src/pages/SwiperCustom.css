@@ -1,0 +1,23 @@
+.custom-nav {
+    background-color: #111; /* qora */
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    color: white !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s ease;
+  }
+  
+  .custom-nav::after {
+    font-size: 16px;
+    color: white !important;
+  }
+  
+  .custom-nav:hover {
+    background-color: #333;
+  }
+  
